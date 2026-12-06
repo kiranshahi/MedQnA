@@ -13,7 +13,6 @@ def main():
 
     for i in range(gpu_count):
         gpu = torch.cuda.get_device_properties(i)
-
         print(f"GPU {i}: {gpu.name} | VRAM: {gpu.total_memory / 1024**3:.2f} GB")
 
     train_script = Path(__file__).resolve().parent / "train.py"

@@ -1,14 +1,14 @@
 from dataclasses import dataclass
 from pathlib import Path
 
-ROOT_DIR = Path(__file__).resolve().parent
+ROOT_DIR = Path(__file__).resolve().parent[1]
 
 
 @dataclass
 class Config:
     # Paths
     model_name: str = "Qwen/Qwen3-1.7B"
-    data_dir: Path = ROOT_DIR / "data"
+    data_dir: Path = ROOT_DIR / "datasets"
     output_root: Path = ROOT_DIR / "outputs"
 
     # Reproducibility
@@ -31,11 +31,6 @@ class Config:
     lora_r: int = 16
     lora_alpha: int = 32
     lora_dropout: float = 0.05
-
-    # Smoke test
-    smoke_steps: int = 100
-    smoke_train_samples: int = 1600
-    smoke_eval_samples: int = 64
 
     # Early stopping
     early_stopping_patience: int = 3

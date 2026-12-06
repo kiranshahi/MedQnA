@@ -48,20 +48,9 @@ def prepare_split(csv_path, tokenizer, cfg):
     return dataset
 
 
-def load_training_data(tokenizer, cfg: Config, mode="full"):
-
-    dataset = DatasetDict({
+def load_training_data(tokenizer, cfg: Config):
+    return DatasetDict({
         "train": prepare_split(cfg.data_dir / "train.csv", tokenizer, cfg),
         "validation": prepare_split(cfg.data_dir / "validation.csv", tokenizer, cfg)
     })
-
-    if mode == "smoke":
-
-        for split, limit in [
-            ("train", cfg.smoke_train_samples),
-            ("validation", cfg.smoke_eval_samples)
-        ]:
-            subset = dataset[split].shuffle(seed=cfg.seed)
-            dataset[split] = subset.select(range(min(limit, len(subset))))
-
-    return dataset
+    
