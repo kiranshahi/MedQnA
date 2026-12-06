@@ -20,8 +20,8 @@ class Config:
     # Training
     num_epochs: int = 5
     learning_rate: float = 1e-4
-    train_batch_size: int = 2
-    eval_batch_size: int = 1
+    train_batch_size: int = 16
+    eval_batch_size: int = 8
     effective_batch_size: int = 16
     warmup_ratio: float = 0.03
     weight_decay: float = 0.01
