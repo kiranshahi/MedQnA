@@ -5,7 +5,7 @@
 
 ```mermaid
 flowchart TD
-    A[Medical question-answer CSVs] --> B[Validate and clean records]
+    A[Medical question-answer Dataset] --> B[Validate and clean records]
     B --> C[Qwen chat template and tokenisation]
     C --> D[Completion mask and length filtering]
     E[Qwen3-1.7B base model] --> F[4-bit NF4 quantisation]
