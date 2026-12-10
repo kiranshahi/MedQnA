@@ -1,5 +1,5 @@
 # MedQnA - Medical Question Answering with Qwen3 and QLoRA
-This project explores parameters efficient fine-tuning of a Large Language Model (LLM) for medical question answering. It adapts Qwen3-1.7B using QLoRA and supervised fine-tuning (SFT) on medical question-answer pairs.
+This project explores parameters efficient fine-tuning of a Large Language Model (LLM) for medical question answering. It adapts Qwen3-1.7B using QLoRA and supervised fine-tuning (SFT) on [medical question-answer pairs (MedQuAD) datasets](https://doi.org/10.1186/s12859-019-3119-4).
 
 ### Demo
 
@@ -27,7 +27,7 @@ flowchart TD
 
 
 ## Acknowledgements
-
+- [MedQuAD Dataset](https://doi.org/10.1186/s12859-019-3119-4)
 - [Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B)
 - [QLoRA paper](https://arxiv.org/abs/2305.14314)
 - [Hugging Face Transformers](https://github.com/huggingface/transformers)
